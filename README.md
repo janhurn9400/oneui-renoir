@@ -119,6 +119,10 @@ The port was developed with **[Claude Code](https://claude.com/claude-code)**, A
 Code wrote the build scripts, the shims and overlays and worked out the fixes from the logs. **janhurn9400** ran
 the project, debugged on the phone and tested every build and feature.
 
+## Support
+
+This port is free. If you like it, you can [buy me a coffee](https://buymeacoffee.com/janhurn9400). It's entirely voluntary and unlocks nothing extra.
+
 ## Credits
 
 - [TrebleDroid](https://github.com/TrebleDroid) for the system-side Bluetooth audio HAL (sysbta).
